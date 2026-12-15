@@ -1,0 +1,20 @@
+{
+  "name": "climage",
+  "package": "climage",
+  "version": "1.0.0",
+  "title": "مكتبة climage للغة APL",
+  "description": "مكتبة climage للغة APL. كلمات عربية للغة APL تلف حزمة climage.",
+  "entry": "climage_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "climage"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "climage"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-climage"
+}
